@@ -1,0 +1,9 @@
+Package: com.example.xhscommentassistant
+Name: XHSCommentAssistant
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: 小红书评论助手插件
+Maintainer: YourName
+Author: YourName
+Section: Tweaks
+Depends: mobilesubstrate

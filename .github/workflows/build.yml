@@ -1,0 +1,43 @@
+# 云端编译 Theos 插件 —— 最简单可用版（推荐）
+# 依赖现成的 theos-action，它会自动装好 Theos + iOS SDK + 工具链。
+name: Build Theos Tweak
+
+on:
+  workflow_dispatch:          # 允许在网页上手动点“Run workflow”
+  push:                       # 每次 push 也自动编译一次
+    branches: [main, master]
+
+jobs:
+  build:
+    # Linux  runner 免费额度充足、启动快；theos-action 同时支持 macos-latest
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. 拉取源码
+        uses: actions/checkout@v4
+
+      - name: 2. 安装 Theos 环境
+        uses: Randomblock1/theos-action@v1
+        # 默认参数即可：自动 clone theos/theos 与 theos/sdks（含 iPhoneOS16.5.sdk）
+
+      - name: 3. 编译并打包
+        run: |
+          rm -f packages/*.deb
+          make package FINALPACKAGE=1
+
+      - name: 4. 汇总产物（.deb + 裸 .dylib）
+        run: |
+          mkdir -p artifacts
+          cp packages/*.deb artifacts/ 2>/dev/null || true
+          find .theos -name 'XHSCommentAssistant.dylib' -type f -exec cp {} artifacts/ \; 2>/dev/null || true
+          echo "==== 产物清单 ===="
+          ls -lh artifacts/
+          echo "==== 校验 dylib 架构 ===="
+          for f in artifacts/*.dylib; do file "$f"; done
+
+      - name: 5. 上传 Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: XHS-Tweak-build
+          path: artifacts/*
+          if-no-files-found: error
