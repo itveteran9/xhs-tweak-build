@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "case": "cached_fan_followback",
+      "sourceFile": "follow-back-analysis-20261006-123809-33F0727D.json",
+      "sourceSHA256": "d9040fc535616b445953d0246b616b20186a45b680a6559464c2bbcf2caf9b1a",
+      "sourceEventCount": 138,
+      "indexBase": 0,
+      "identitiesAnonymized": true,
+      "reads": [
+        {
+          "eventIndex": 71,
+          "at": 1791290235.729875,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "stage": "request_before_observed_manual_follow_call",
+          "requestAt": 1791290235.527905,
+          "responseAt": 1791290235.72071,
+          "rawState": "fans",
+          "rawStateKind": "string",
+          "identityMatched": 1,
+          "identityConflict": false,
+          "stateConflict": false,
+          "schemaRejected": false,
+          "nativeRouteVerified": true,
+          "nativeRouteUserBound": 1,
+          "cacheClass": "XYPMMessageChatModel",
+          "cacheIdentityBound": true,
+          "cacheRawState": "fans",
+          "cacheUsed": false,
+          "followObservedAtRequest": false,
+          "crossedManualFollowBoundary": false
+        },
+        {
+          "eventIndex": 114,
+          "at": 1791290262.711,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "stage": "request_after_observed_manual_follow_call",
+          "requestAt": 1791290262.555953,
+          "responseAt": 1791290262.705754,
+          "rawState": "both",
+          "rawStateKind": "string",
+          "identityMatched": 1,
+          "identityConflict": false,
+          "stateConflict": false,
+          "schemaRejected": false,
+          "nativeRouteVerified": true,
+          "nativeRouteUserBound": 1,
+          "cacheClass": "XYPMMessageChatModel",
+          "cacheIdentityBound": true,
+          "cacheRawState": "fans",
+          "cacheUsed": false,
+          "followObservedAtRequest": true,
+          "crossedManualFollowBoundary": false
+        }
+      ],
+      "profileBefore": [
+        {
+          "eventIndex": 93,
+          "at": 1791290258.5475101,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "rawState": "fans",
+          "isFollowed": false,
+          "isFollowedKnown": true,
+          "isFollowedABI": "B16@0:8",
+          "profileUserID": "identity_3"
+        },
+        {
+          "eventIndex": 95,
+          "at": 1791290258.5551538,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "rawState": "fans",
+          "isFollowed": false,
+          "isFollowedKnown": true,
+          "isFollowedABI": "B16@0:8",
+          "profileUserID": "identity_3"
+        }
+      ],
+      "followCalls": [
+        {
+          "eventIndex": 91,
+          "at": 1791290258.53726,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "selector": "followWithId:scene:subScene:parentSource:",
+          "targetMatched": true
+        }
+      ],
+      "followCallbacks": [
+        {
+          "eventIndex": 97,
+          "at": 1791290258.557718,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "callbackKind": "host_subscribe",
+          "callbackAt": 1791290258.537282,
+          "callID": "identity_4",
+          "subscriptionID": "identity_5",
+          "targetMatched": true,
+          "signalTargetBound": true
+        },
+        {
+          "eventIndex": 105,
+          "at": 1791290258.767418,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "callbackKind": "next",
+          "callbackAt": 1791290258.715347,
+          "callID": "identity_4",
+          "subscriptionID": "identity_5",
+          "targetMatched": true,
+          "signalTargetBound": true,
+          "rawState": "both"
+        },
+        {
+          "eventIndex": 107,
+          "at": 1791290258.771555,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "callbackKind": "completed",
+          "callbackAt": 1791290258.737492,
+          "callID": "identity_4",
+          "subscriptionID": "identity_5",
+          "targetMatched": true,
+          "signalTargetBound": true
+        }
+      ],
+      "stateChanges": [
+        {
+          "eventIndex": 74,
+          "at": 1791290241.773244,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "fans",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 75,
+          "at": 1791290241.775241,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "fans",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 76,
+          "at": 1791290241.7764459,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "fans",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 77,
+          "at": 1791290241.777333,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFUser",
+          "rawState": "fans",
+          "isFollowed": false
+        },
+        {
+          "eventIndex": 78,
+          "at": 1791290241.778503,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "fans",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 79,
+          "at": 1791290241.779593,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "none",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 80,
+          "at": 1791290241.780438,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFUser",
+          "rawState": "fans",
+          "isFollowed": false
+        },
+        {
+          "eventIndex": 100,
+          "at": 1791290258.723779,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "NSKVONotifying_XYPFRawUser",
+          "rawState": "none",
+          "followed": true,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 101,
+          "at": 1791290258.72887,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "NSKVONotifying_XYPFRawUser",
+          "rawState": "follows",
+          "followed": true,
+          "notFollowing": false
+        },
+        {
+          "eventIndex": 102,
+          "at": 1791290258.731543,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "NSKVONotifying_XYPFUser",
+          "rawState": "fans",
+          "isFollowed": true
+        }
+      ],
+      "messageSubmissions": [
+        {
+          "eventIndex": 126,
+          "at": 1791290271.0801191,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "operation": "comment_card",
+          "operationID": "identity_6",
+          "messageKeys": [
+            "identity_7",
+            "identity_8"
+          ]
+        },
+        {
+          "eventIndex": 133,
+          "at": 1791290274.370106,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "operation": "text",
+          "operationID": "identity_11",
+          "messageKeys": [
+            "identity_12",
+            "identity_13"
+          ]
+        }
+      ],
+      "messageAcks": [
+        {
+          "eventIndex": 129,
+          "at": 1791290271.299407,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "operation": "comment_card",
+          "operationID": "identity_6",
+          "messageKeys": [
+            "identity_7",
+            "identity_9",
+            "identity_10"
+          ],
+          "success": true,
+          "matchedOperation": 1,
+          "classification": "native_success",
+          "errorPresent": false,
+          "senderID": "identity_1",
+          "receiverID": "identity_3",
+          "serverMessageIDPresent": true,
+          "recipientDeliveryConfirmed": false
+        },
+        {
+          "eventIndex": 135,
+          "at": 1791290274.566582,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "operation": "text",
+          "operationID": "identity_11",
+          "messageKeys": [
+            "identity_12",
+            "identity_14",
+            "identity_15"
+          ],
+          "success": true,
+          "matchedOperation": 1,
+          "classification": "native_success",
+          "errorPresent": false,
+          "senderID": "identity_1",
+          "receiverID": "identity_3",
+          "serverMessageIDPresent": true,
+          "recipientDeliveryConfirmed": false
+        }
+      ]
+    },
+    {
+      "case": "first_chat_fan_followback",
+      "sourceFile": "follow-back-analysis-20261006-124945-C97BC238.json",
+      "sourceSHA256": "14100a0c7c817acdd259f3bbf398c6f57871e264dff090e414162d5193078d74",
+      "sourceEventCount": 136,
+      "indexBase": 0,
+      "identitiesAnonymized": true,
+      "reads": [
+        {
+          "eventIndex": 55,
+          "at": 1791290931.612822,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "stage": "request_before_observed_manual_follow_call",
+          "requestAt": 1791290931.4495401,
+          "responseAt": 1791290931.605612,
+          "rawState": "fans",
+          "rawStateKind": "string",
+          "identityMatched": 1,
+          "identityConflict": false,
+          "stateConflict": false,
+          "schemaRejected": false,
+          "nativeRouteVerified": true,
+          "nativeRouteUserBound": 1,
+          "cacheClass": "nil",
+          "cacheIdentityBound": false,
+          "cacheRawState": null,
+          "cacheUsed": false,
+          "followObservedAtRequest": false,
+          "crossedManualFollowBoundary": false
+        },
+        {
+          "eventIndex": 67,
+          "at": 1791290943.455243,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "stage": "request_before_observed_manual_follow_call",
+          "requestAt": 1791290943.2814322,
+          "responseAt": 1791290943.446049,
+          "rawState": "fans",
+          "rawStateKind": "string",
+          "identityMatched": 1,
+          "identityConflict": false,
+          "stateConflict": false,
+          "schemaRejected": false,
+          "nativeRouteVerified": true,
+          "nativeRouteUserBound": 1,
+          "cacheClass": "nil",
+          "cacheIdentityBound": false,
+          "cacheRawState": null,
+          "cacheUsed": false,
+          "followObservedAtRequest": false,
+          "crossedManualFollowBoundary": false
+        },
+        {
+          "eventIndex": 106,
+          "at": 1791290964.292908,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "stage": "request_after_observed_manual_follow_call",
+          "requestAt": 1791290964.113371,
+          "responseAt": 1791290964.282063,
+          "rawState": "both",
+          "rawStateKind": "string",
+          "identityMatched": 1,
+          "identityConflict": false,
+          "stateConflict": false,
+          "schemaRejected": false,
+          "nativeRouteVerified": true,
+          "nativeRouteUserBound": 1,
+          "cacheClass": "XYPMMessageChatModel",
+          "cacheIdentityBound": true,
+          "cacheRawState": "both",
+          "cacheUsed": false,
+          "followObservedAtRequest": true,
+          "crossedManualFollowBoundary": false
+        },
+        {
+          "eventIndex": 108,
+          "at": 1791290968.642624,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "stage": "request_after_observed_manual_follow_call",
+          "requestAt": 1791290968.4673262,
+          "responseAt": 1791290968.632797,
+          "rawState": "both",
+          "rawStateKind": "string",
+          "identityMatched": 1,
+          "identityConflict": false,
+          "stateConflict": false,
+          "schemaRejected": false,
+          "nativeRouteVerified": true,
+          "nativeRouteUserBound": 1,
+          "cacheClass": "XYPMMessageChatModel",
+          "cacheIdentityBound": true,
+          "cacheRawState": "both",
+          "cacheUsed": false,
+          "followObservedAtRequest": true,
+          "crossedManualFollowBoundary": false
+        }
+      ],
+      "profileBefore": [
+        {
+          "eventIndex": 82,
+          "at": 1791290960.40398,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "rawState": "fans",
+          "isFollowed": false,
+          "isFollowedKnown": true,
+          "isFollowedABI": "B16@0:8",
+          "profileUserID": "identity_3"
+        },
+        {
+          "eventIndex": 84,
+          "at": 1791290960.411612,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "rawState": "fans",
+          "isFollowed": false,
+          "isFollowedKnown": true,
+          "isFollowedABI": "B16@0:8",
+          "profileUserID": "identity_3"
+        }
+      ],
+      "followCalls": [
+        {
+          "eventIndex": 80,
+          "at": 1791290960.393297,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "selector": "followWithId:scene:subScene:parentSource:",
+          "targetMatched": true
+        }
+      ],
+      "followCallbacks": [
+        {
+          "eventIndex": 86,
+          "at": 1791290960.41475,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "callbackKind": "host_subscribe",
+          "callbackAt": 1791290960.393327,
+          "callID": "identity_4",
+          "subscriptionID": "identity_5",
+          "targetMatched": true,
+          "signalTargetBound": true
+        },
+        {
+          "eventIndex": 94,
+          "at": 1791290960.687856,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "callbackKind": "next",
+          "callbackAt": 1791290960.643313,
+          "callID": "identity_4",
+          "subscriptionID": "identity_5",
+          "targetMatched": true,
+          "signalTargetBound": true,
+          "rawState": "both"
+        },
+        {
+          "eventIndex": 96,
+          "at": 1791290960.689124,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "callbackKind": "completed",
+          "callbackAt": 1791290960.661978,
+          "callID": "identity_4",
+          "subscriptionID": "identity_5",
+          "targetMatched": true,
+          "signalTargetBound": true
+        }
+      ],
+      "stateChanges": [
+        {
+          "eventIndex": 71,
+          "at": 1791290946.6532412,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "fans",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 72,
+          "at": 1791290946.6557178,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "fans",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 73,
+          "at": 1791290946.6573749,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "fans",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 74,
+          "at": 1791290946.658664,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFUser",
+          "rawState": "fans",
+          "isFollowed": false
+        },
+        {
+          "eventIndex": 75,
+          "at": 1791290946.660437,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "fans",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 76,
+          "at": 1791290946.661978,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFRawUser",
+          "rawState": "none",
+          "followed": false,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 77,
+          "at": 1791290946.663148,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "XYPFUser",
+          "rawState": "fans",
+          "isFollowed": false
+        },
+        {
+          "eventIndex": 89,
+          "at": 1791290960.6493921,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "NSKVONotifying_XYPFRawUser",
+          "rawState": "none",
+          "followed": true,
+          "notFollowing": true
+        },
+        {
+          "eventIndex": 90,
+          "at": 1791290960.654016,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "NSKVONotifying_XYPFRawUser",
+          "rawState": "follows",
+          "followed": true,
+          "notFollowing": false
+        },
+        {
+          "eventIndex": 91,
+          "at": 1791290960.656924,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "nativeClass": "NSKVONotifying_XYPFUser",
+          "rawState": "fans",
+          "isFollowed": true
+        }
+      ],
+      "messageSubmissions": [
+        {
+          "eventIndex": 125,
+          "at": 1791290974.02836,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "operation": "comment_card",
+          "operationID": "identity_6",
+          "messageKeys": [
+            "identity_7",
+            "identity_8"
+          ]
+        },
+        {
+          "eventIndex": 132,
+          "at": 1791290975.875212,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "operation": "text",
+          "operationID": "identity_11",
+          "messageKeys": [
+            "identity_12",
+            "identity_13"
+          ]
+        }
+      ],
+      "messageAcks": [
+        {
+          "eventIndex": 128,
+          "at": 1791290974.158303,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "operation": "comment_card",
+          "operationID": "identity_6",
+          "messageKeys": [
+            "identity_7",
+            "identity_9",
+            "identity_10"
+          ],
+          "success": true,
+          "matchedOperation": 1,
+          "classification": "native_success",
+          "errorPresent": false,
+          "senderID": "identity_1",
+          "receiverID": "identity_3",
+          "serverMessageIDPresent": true,
+          "recipientDeliveryConfirmed": false
+        },
+        {
+          "eventIndex": 134,
+          "at": 1791290975.984555,
+          "accountID": "identity_1",
+          "runID": "identity_2",
+          "userID": "identity_3",
+          "operation": "text",
+          "operationID": "identity_11",
+          "messageKeys": [
+            "identity_12",
+            "identity_14",
+            "identity_15"
+          ],
+          "success": true,
+          "matchedOperation": 1,
+          "classification": "native_success",
+          "errorPresent": false,
+          "senderID": "identity_1",
+          "receiverID": "identity_3",
+          "serverMessageIDPresent": true,
+          "recipientDeliveryConfirmed": false
+        }
+      ]
+    }
+  ]
+}
